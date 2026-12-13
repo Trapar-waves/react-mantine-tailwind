@@ -3,14 +3,14 @@
   "type": "module",
   "version": "2.0.2",
   "packageManager": "pnpm@12.28.0",
-  "description": "A React template integrating Mantine UI and Tailwind CSS for modern web development",
+  "description": "React template pairing Mantine components with Tailwind CSS utilities.",
   "author": {
     "email": "admin@rikka.cc",
     "name": "Rikka",
     "url": "https://github.com/Muromi-Rikka"
   },
-  "licence": "MIT",
-  "homepage": "https://github.com/Trapar-waves/react-mantine-tailwind",
+  "license": "MIT",
+  "homepage": "https://trapar-waves.github.io/website/templates/react-mantine-tailwind/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Trapar-waves/react-mantine-tailwind.git"

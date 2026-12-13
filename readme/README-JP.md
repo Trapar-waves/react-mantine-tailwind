@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/react-mantine-tailwind
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/react-mantine-tailwind)
@@ -7,13 +11,17 @@
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Trapar-waves/react-mantine-tailwind/release.yml)
 ![Renovate](https://img.shields.io/badge/renovate-enabled-blue)
 
----
-
 [English](../README.md) | [中文](./README-CN.md) | [Русский язык](./README-RU.md)
 
-> React、Mantine UI、Tailwind CSS を統合したモダンな Web 開発テンプレート。Rsbuild、TypeScript、ESLint（Antfu 設定）、Iconify サポート付き。
+> Mantine コンポーネントと Tailwind CSS ユーティリティを組み合わせた React テンプレート。
 
-![react-mantine-tailwind hero](../assets/readme/hero.svg)
+![React Mantine Tailwind](../assets/readme/hero.svg)
+
+![React Mantine Tailwind プレビュー](../assets/readme/preview.jpeg)
+
+## 🚀 ライブデモ
+
+[trapar-waves.github.io/react-mantine-tailwind](https://trapar-waves.github.io/react-mantine-tailwind/)
 
 ![Features](../assets/readme/headers/features.svg)
 
@@ -46,30 +54,26 @@
 
 ![Getting Started](../assets/readme/headers/getting-started.svg)
 
-## 前提条件
+### 前提条件
 
-- Node.js（>= 18.x 推奨）
-- パッケージマネージャー（npm、yarn、または pnpm）
+- Node.js >= 24
+- pnpm、npm、bun のいずれか
 
 ### インストール
 
-1. テンプレートを使用して新しいプロジェクトを作成：
+```bash
+pnpm create trapar-waves
+```
 
-   ```bash
-   pnpm create trapar-waves
-   ```
+その他のパッケージマネージャー：
 
-2. プロジェクトディレクトリに移動し、依存関係をインストール：
+```bash
+npm create trapar-waves
+pnpm dlx create-trapar-waves
+bunx create-trapar-waves
+```
 
-   ```bash
-   pnpm install
-   ```
-
-3. 開発サーバーを起動：
-
-   ```bash
-   pnpm dev
-   ```
+次にテンプレート一覧から `react-mantine-tailwind` を選び、`pnpm install` で依存関係をインストールして、`pnpm dev` で起動します。
 
 ![Project Structure](../assets/readme/headers/project-structure.svg)
 
@@ -86,6 +90,29 @@
 ├── eslint.config.js   # ESLint 設定
 └── package.json       # プロジェクトの依存関係とスクリプト
 ```
+
+## 🧹 チェックリスト
+
+- [ ] `package.json` の `name` と `description` を変更する
+- [ ] ページタイトルと favicon を差し替える
+- [ ] `LICENSE` の著作権者を変更する
+- [ ] `release.yml`（npm へ公開されます）と不要な `pages.yml` を削除する
+- [ ] サブパス配下にデプロイする場合は `BASE_PATH` を設定する
+- [ ] サンプルデータを削除する
+
+## 🧭 どれを選ぶか
+
+| テンプレート | こんなときに |
+|---|---|
+| React Tailwind | 最小構成の React + Tailwind ベースが欲しい |
+| React Mantine Tailwind | 既製の Mantine コンポーネントと Tailwind ユーティリティを併用したい |
+| React TanStack | 型安全なルーティングとサーバー状態キャッシュが欲しい |
+| React Ant Design Pro | エンタープライズ向け管理画面の骨組みが欲しい |
+| React Three MapLibre | MapLibre 上で 3D マップを描きたい |
+| React VisGL MapLibre | Deck.gl で大規模な地理空間可視化をしたい |
+| Vue Tailwind | 最小構成の Vue 3 ベースが欲しい |
+| CLI Template | バンドルと色付きログを備えた Node CLI が欲しい |
+| LLM Template | テスト付きの型安全な AI アプリが欲しい |
 
 ![Contributing](../assets/readme/headers/contributing.svg)
 
@@ -108,5 +135,11 @@ MIT License © 2025 Trapar Waves
 
 ## 🔗 リンク
 
-- **リポジトリ：** [https://github.com/Trapar-waves/react-mantine-tailwind](https://github.com/Trapar-waves/react-mantine-tailwind)
-- **Issues：** [https://github.com/Trapar-waves/react-mantine-tailwind/issues](https://github.com/Trapar-waves/react-mantine-tailwind/issues)
+- **リポジトリ：** https://github.com/Trapar-waves/react-mantine-tailwind
+- **Issues：** https://github.com/Trapar-waves/react-mantine-tailwind/issues
+- **ウェブサイト：** https://trapar-waves.github.io/website/
+- **ドキュメント：** https://trapar-waves.github.io/website/docs/
+
+---
+
+名前は『エウレカセブン』のトラパー・ウェイヴに由来しています。
